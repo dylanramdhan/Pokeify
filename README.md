@@ -63,5 +63,5 @@ Follow these steps to do so:
   * Save the *.env* file after updating the credentials.
 
 ## Resources
-[Poké API](https://pokeapi.co/) <br>
+[Pokémon API](https://pokeapi.co/) <br>
 [Spotify API](https://developer.spotify.com/documentation/web-api) <br>
